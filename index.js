@@ -10,7 +10,7 @@ const client = new Client({
   ]
 });
 
-client.once('ready', () => {
+client.once('clientReady', () => {
   console.log(`✅ 로그인 완료: ${client.user.tag}`);
 });
 
